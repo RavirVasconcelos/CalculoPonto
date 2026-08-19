@@ -1,0 +1,14 @@
+C:\Users\ravir.vasconcelos\source\repos\Calcula de Ponto\Calcula de Ponto\bin\Debug\net8.0\Calcula de Ponto.exe
+C:\Users\ravir.vasconcelos\source\repos\Calcula de Ponto\Calcula de Ponto\bin\Debug\net8.0\Calcula de Ponto.deps.json
+C:\Users\ravir.vasconcelos\source\repos\Calcula de Ponto\Calcula de Ponto\bin\Debug\net8.0\Calcula de Ponto.runtimeconfig.json
+C:\Users\ravir.vasconcelos\source\repos\Calcula de Ponto\Calcula de Ponto\bin\Debug\net8.0\Calcula de Ponto.dll
+C:\Users\ravir.vasconcelos\source\repos\Calcula de Ponto\Calcula de Ponto\bin\Debug\net8.0\Calcula de Ponto.pdb
+C:\Users\ravir.vasconcelos\source\repos\Calcula de Ponto\Calcula de Ponto\obj\Debug\net8.0\Calcula de Ponto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ravir.vasconcelos\source\repos\Calcula de Ponto\Calcula de Ponto\obj\Debug\net8.0\Calcula de Ponto.AssemblyInfoInputs.cache
+C:\Users\ravir.vasconcelos\source\repos\Calcula de Ponto\Calcula de Ponto\obj\Debug\net8.0\Calcula de Ponto.AssemblyInfo.cs
+C:\Users\ravir.vasconcelos\source\repos\Calcula de Ponto\Calcula de Ponto\obj\Debug\net8.0\Calcula de Ponto.csproj.CoreCompileInputs.cache
+C:\Users\ravir.vasconcelos\source\repos\Calcula de Ponto\Calcula de Ponto\obj\Debug\net8.0\Calcula de Ponto.dll
+C:\Users\ravir.vasconcelos\source\repos\Calcula de Ponto\Calcula de Ponto\obj\Debug\net8.0\refint\Calcula de Ponto.dll
+C:\Users\ravir.vasconcelos\source\repos\Calcula de Ponto\Calcula de Ponto\obj\Debug\net8.0\Calcula de Ponto.pdb
+C:\Users\ravir.vasconcelos\source\repos\Calcula de Ponto\Calcula de Ponto\obj\Debug\net8.0\Calcula de Ponto.genruntimeconfig.cache
+C:\Users\ravir.vasconcelos\source\repos\Calcula de Ponto\Calcula de Ponto\obj\Debug\net8.0\ref\Calcula de Ponto.dll
